@@ -1,0 +1,6 @@
+{
+  "name": "MACHINE LEARNING BASED SMART WASTE MANAGEMENT AND RECYCLING SYSTEM",
+  "description": "AI-powered smart waste management and recycling platform that identifies multiple waste objects in images and live camera feeds, segregates mixed waste, provides decomposition estimates and recycling guidance, and tracks user analytics and detection history.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

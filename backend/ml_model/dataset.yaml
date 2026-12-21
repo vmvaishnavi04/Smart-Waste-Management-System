@@ -1,0 +1,24 @@
+# YOLOv8 9-Class Smart Waste Detection Dataset Configuration
+# Prepare your annotated dataset (e.g., TACO / TrashNet / custom Roboflow export)
+# in standard YOLO bounding-box format:
+#   datasets/smart_waste/
+#     images/train/   labels/train/
+#     images/val/     labels/val/
+#     images/test/    labels/test/
+
+path: ../datasets/smart_waste
+train: images/train
+val: images/val
+test: images/test
+
+nc: 9
+names:
+  0: Plastic
+  1: Paper
+  2: Cardboard
+  3: Glass
+  4: Metal
+  5: Organic waste
+  6: E-waste
+  7: Textile waste
+  8: Other / Unknown waste
